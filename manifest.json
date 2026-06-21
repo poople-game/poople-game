@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "Poople Game Unlimited — Daily Word Ladder",
+  "short_name": "Poople",
+  "description": "Play Poople game unlimited — a free word ladder game. Get today's poople answer, practice poople unlimited rounds, and reach POOP one letter at a time. Daily challenge + unlimited mode, no signup.",
+  "version": "1.0.0",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Poople Game Unlimited — Play now",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "homepage_url": "https://poople-game.com/?ref=extension",
+  "permissions": [],
+  "host_permissions": [],
+  "minimum_chrome_version": "88"
+}
